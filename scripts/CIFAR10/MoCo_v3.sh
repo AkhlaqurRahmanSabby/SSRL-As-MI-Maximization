@@ -1,0 +1,19 @@
+python3 main.py \
+    --model_name MoCo\
+    --dataset CIFAR10 \
+    --architecture ResNet18 \
+    --num_classes 10 \
+    --epochs 1000 \
+    --warmup_epochs 5 \
+    --batch_size 512 \
+    --initial_lr 0.05 \
+    --weight_decay 0.0005 \
+    --temperature 0.1 \
+    --num_runs 3 \
+    --augmentation \
+    --feature_dim 2048 \
+    --projection_dim 256 \
+    --projection_layer 2 \
+    --model_save_interval 50 \
+    --model_evaluation_interval 1000 \
+    --num_workers 16

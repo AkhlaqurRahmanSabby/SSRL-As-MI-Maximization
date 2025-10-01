@@ -1,0 +1,19 @@
+python3 main.py \
+    --model_name SimCLR\
+    --dataset CIFAR100 \
+    --architecture ResNet18 \
+    --num_classes 100 \
+    --epochs 1000 \
+    --warmup_epochs 5 \
+    --batch_size 512 \
+    --initial_lr 0.03 \
+    --weight_decay 0.0001 \
+    --temperature 0.1 \
+    --num_runs 3 \
+    --augmentation \
+    --feature_dim 2048 \
+    --projection_dim 128 \
+    --projection_layer 2 \
+    --model_save_interval 50 \
+    --model_evaluation_interval 1000 \
+    --num_workers 16

@@ -1,0 +1,19 @@
+python3 main.py \
+    --model_name JMI\
+    --dataset ImageNet100 \
+    --architecture ResNet50 \
+    --num_classes 100 \
+    --epochs 800 \
+    --warmup_epochs 10 \
+    --batch_size 256 \
+    --initial_lr 0.05 \
+    --weight_decay 0.0001 \
+    --temperature 0.1 \
+    --num_runs 3 \
+    --augmentation \
+    --feature_dim 512 \
+    --projection_dim 256 \
+    --projection_layer 3 \
+    --model_save_interval 50 \
+    --model_evaluation_interval 1000 \
+    --num_workers 16
